@@ -1,7 +1,3 @@
-shared_script '@sz_filtering/ai_module_fg-obfuscated.lua'
-shared_script '@sz_filtering/protection_shared-obfuscated.lua'
-shared_script '@sz_filtering/vrp_shared-obfuscated.lua'
-shared_script '@sz_filtering/shared_fg-obfuscated.lua'
 --[[
     fmLib - A library for FiveM developers
 
@@ -19,55 +15,35 @@ version '2.0.3'
 lua54 'yes'
 
 shared_script {
-  'settings.lua',
-  'init.lua',
-  'modules/**/shared.lua',
-  'adapters/base.lua',
-  'adapters/detector.lua',
+	'settings.lua',
+	'init.lua',
+	'modules/**/shared.lua',
+	'adapters/base.lua',
+	'adapters/detector.lua',
 }
 
 client_scripts {
-  'modules/cl_overrides.lua',
-  'modules/**/client.lua',
-  'modules/web/client/*.lua',
-  'adapters/client/**/*.lua',
-  'adapters/client/*.lua',
-  'api.lua',
+	'modules/cl_overrides.lua',
+	'modules/**/client.lua',
+	'modules/web/client/*.lua',
+	'adapters/client/**/*.lua',
+	'adapters/client/*.lua',
+	'api.lua',
 }
 
 server_scripts {
-  '@oxmysql/lib/MySQL.lua',
-  'versioncontrol.lua',
-  'modules/**/server.lua',
-  'adapters/server/**/*.lua',
-  'adapters/server/*.lua',
-  'api.lua',
+	'@oxmysql/lib/MySQL.lua',
+	'versioncontrol.lua',
+	'modules/**/server.lua',
+	'adapters/server/**/*.lua',
+	'adapters/server/*.lua',
+	'api.lua',
 }
 
 ui_page 'web/build/index.html'
 
 files {
-  'web/build/index.html',
-  'web/build/**/*',
-  'web/assets/**/*',
+	'web/build/index.html',
+	'web/build/**/*',
+	'web/assets/**/*',
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
